@@ -5,19 +5,12 @@ title: Infinity Insurance Agency
 We are grateful to Infinity Insurance Agency for sponsoring the Florida _FIRST_ Tech Challenge program and the 2026 Florida Championship.
 
 !!! About Infinity Insurance Agency
-At Infinity Insurance Agency Inc. (IIA), your vehicle insurance is our top priority.
-We are a leading provider of personal and [commercial auto insurance](https://www.infinityauto.com/commercial-auto-insurance) options, and we specialize in helping you to find tailored coverage to fit your unique needs.
-Whether you are looking to insure your family's cars or your business fleet, we offer a range of customizable options to ensure you receive the right coverage at the right price.
-Our mission is to balance reliable insurance options with affordability, to help our clients to be insured without breaking the bank.
-
-Infinity Insurance Agency Inc. was founded with a commitment to delivering top-notch insurance solutions.
-Over the years, we've grown and evolved, consistently reaching key milestones that highlight our dedication to excellence.
-
-With our Spanish bilingual agents, we are well-equipped to meet the diverse needs of our clients.
-Our team's expertise guarantees that you receive personalized and attentive service every time you interact with us.
+Infinity Insurance Agency Inc. (IIA) is a provider of personal and [commercial auto insurance](https://www.infinityauto.com/?utm_source=client_website&utm_medium=newsletter&utm_campaign=firsttechflorida) options, specializing in helping customers find tailored coverage to fit their unique needs.
+Their mission is to balance reliable insurance options with affordability, to help their clients to be insured without breaking the bank.
+Their Spanish bilingual agents help meet the diverse needs of their clients.
 !!!
 
-Learn more about Infinity Insurance Agency at [www.infinityauto.com](https://www.infinityauto.com/).
+Learn more about Infinity Insurance Agency at [www.infinityauto.com](https://www.infinityauto.com/?utm_source=client_website&utm_medium=newsletter&utm_campaign=firsttechflorida).
 
 ## 2026 and 2027 Program Sponsor
 
