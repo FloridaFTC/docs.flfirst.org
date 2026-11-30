@@ -9,6 +9,10 @@ Program Delivery Partner<br>
 [afoster@firstpartners.org](mailto:afoster@firstpartners.org)
 !!!
 
+Or, if you'd like to make a tax-deductible contribution right now:
+
+[!ref icon=":rocket:" target="blank" text="Donate Now"](https://www.zeffy.com/en-US/donation-form/florida-first-tech-challenge)
+
 ## Opportunities
 
 There are three main opportunities to support the Florida _FIRST_ Tech Challenge program:
