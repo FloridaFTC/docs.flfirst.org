@@ -5,7 +5,7 @@ This document contains information about ordering League Tournament trophies for
 _FIRST_ Tech Challenge provides a standard Trophy design through its official trophy vendor, Sports Awards.
 Orders are placed on [their website](https://ftc.firstinspiresawards.com/).
 
-Leagues are **not required** to use the official venue, but they **are required** to find trophies of similar quality.
+Leagues are **not required** to use the official vendor, but they **are required** to find trophies of similar quality.
 If you have an existing relationship with a different vendor, or an alternative method for acquiring or making trophies for your League Tournament, please compare them with the official trophies and make the best choice for your league.
 
 ## Decisions

@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849320819786">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.7.0-preview.849859812804">
 
     <!-- See retype.com -->
-    <meta name="generator" content="Retype 4.6.0">
+    <meta name="generator" content="Retype 4.7.0-preview">
 
     <!-- Primary Meta Tags -->
     <title>Event Checklist</title>
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849320819786" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.7.0-preview.849859812804" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849320819786" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849320819786" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.7.0-preview.849859812804" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/retype.js?v=4.7.0-preview" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.7.0-preview.849859812804" data-turbo-eval="false" defer></script>
 
     <style>
       .light .retype-markdown thead {
@@ -58,14 +58,14 @@
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
     <div class="absolute bottom-0 left-0" style="top: 5rem; right: 50%"></div>
 
-    <header id="retype-header" class="sticky top-0 z-30 flex w-full h-16 bg-header-bg border-b border-header-border md:h-20">
+    <header id="retype-header" class="sticky top-0 z-30 flex w-full bg-header-bg border-b border-header-border layout-header-height">
         <div class="container relative flex items-center justify-between pr-6 grow md:justify-start">
             <!-- Mobile menu button skeleton -->
             <button v-cloak class="skeleton retype-mobile-menu-button flex items-center justify-center shrink-0 overflow-hidden dark:text-white focus:outline-hidden rounded-full w-10 h-10 ml-3.5 md:hidden"><svg xmlns="http://www.w3.org/2000/svg" class="mb-px shrink-0" width="24" height="24" viewBox="0 0 24 24" role="presentation" style="margin-bottom: 0px;"><g fill="currentColor"><path d="M2 4h20v2H2zM2 11h20v2H2zM2 18h20v2H2z"></path></g></svg></button>
             <div v-cloak id="retype-sidebar-left-toggle-button"></div>
     
             <!-- Logo -->
-            <div class="flex items-center justify-between h-full py-2 md:w-75">
+            <div class="flex items-center justify-between h-full py-2 layout-sidebar-left-width-md">
                 <div class="flex items-center px-2 md:px-6">
                     <a id="retype-branding-logo" href="https://docs.flfirst.org/" class="flex items-center leading-snug text-xl">
                         <span class="dark:text-white font-bold line-clamp-1 md:line-clamp-2">Florida FIRST Tech Challenge</span>
@@ -100,7 +100,7 @@
 
     <div id="retype-container" class="container relative flex bg-white">
         <!-- Sidebar Skeleton -->
-        <div v-cloak class="fixed flex flex-col shrink-0 duration-300 ease-in-out bg-sidebar-left-bg border-sidebar-left-border sidebar top-20 w-75 border-r h-screen md:sticky transition-transform skeleton">
+        <div v-cloak class="fixed flex flex-col shrink-0 duration-300 ease-in-out bg-sidebar-left-bg border-sidebar-left-border sidebar border-r h-screen md:sticky transition-transform skeleton layout-header-offset-desktop layout-sidebar-left-width">
         
             <div class="flex items-center h-16 px-6">
                 <input id="retype-filter-input-mock" class="w-full h-10 pl-8 px-3 py-2 transition-colors duration-200 ease-linear bg-filter-bg border border-filter-border rounded-lg shadow-none md:text-sm hover:border-filter-border-hover focus:outline-hidden focus:border-filter-border-focus placeholder-filter-placeholder" type="text">
@@ -150,7 +150,7 @@
         <div class="grow min-w-0 bg-body-bg">
             <!-- Render "toolbar" template here on api pages --><!-- Render page content -->
 <div class="flex">
-    <div id="retype-main" class="min-w-0 p-4 grow md:px-16">
+    <div id="retype-main" class="layout-content-default min-w-0 p-4 grow mx-auto md:px-16">
         <main class="relative pb-12 lg:pt-2">
             <div class="relative retype-markdown" id="retype-content">
                 <!-- Rendered if sidebar right is enabled -->
@@ -246,20 +246,12 @@ Remember that only teams which have completed the <em>FIRST</em> registration pa
 It may take a few days for completed payments to get synced.</p>
 <h3 id="to-register-for-an-event">To register for an event:</h3>
 <ol>
-<li>
-<p>Find the event on the Florida website (<a href="https://flfirst.org/events">https://flfirst.org/events</a>) or directly in Region Manager (<a href="https://ftcregion.com/s/2025/r/fl/events">https://ftcregion.com/s/2025/r/fl/events</a>) — it’s the same list.
-Click “register” or find the registration tab.</p>
-</li>
-<li>
-<p>(Make sure you’re logged in to Region Manager.)</p>
-</li>
-<li>
-<p>Your team(s) will be listed along with their current registration status.
-You can select multiple to register all at once.</p>
-</li>
-<li>
-<p>Confirm registration.</p>
-</li>
+<li>Find the event on the Florida website (<a href="https://flfirst.org/events">https://flfirst.org/events</a>) or directly in Region Manager (<a href="https://ftcregion.com/s/2025/r/fl/events">https://ftcregion.com/s/2025/r/fl/events</a>) — it’s the same list.
+Click “register” or find the registration tab.</li>
+<li>(Make sure you’re logged in to Region Manager.)</li>
+<li>Your team(s) will be listed along with their current registration status.
+You can select multiple to register all at once.</li>
+<li>Confirm registration.</li>
 </ol>
 <p>If you need to rescind your event registration for any reason, you can do so.
 Please also reach out to your league leaders to inform them.</p>
@@ -305,16 +297,10 @@ This includes:</p>
 Conditions on the field are different with four robots; defensive play and game strategies can lead to big hits and breakage.
 It&#x27;s important to prepare your robot:</p>
 <ul>
-<li>
-<p>Read through the Best Practices of the <a href="https://ftc-resources.firstinspires.org/ftc/archive/2026/team/robot-wires">Robot Wiring Guide</a>.
-Spending an hour implementing these recommendations can change the outcome of a match on event day.</p>
-</li>
-<li>
-<p>Check for loose bolts and set screws.</p>
-</li>
-<li>
-<p>If you have access to a battery tester, test your batteries and choose the best ones for event day.</p>
-</li>
+<li>Read through the Best Practices of the <a href="https://ftc-resources.firstinspires.org/ftc/archive/2026/team/robot-wires">Robot Wiring Guide</a>.
+Spending an hour implementing these recommendations can change the outcome of a match on event day.</li>
+<li>Check for loose bolts and set screws.</li>
+<li>If you have access to a battery tester, test your batteries and choose the best ones for event day.</li>
 </ul>
 <h2 id="6-create-a-pre-match-checklist">6. Create a Pre-Match Checklist</h2>
 <p>Event day is stressful on participants.
@@ -373,7 +359,7 @@ This includes:</p>
 
     <!-- Rendered if sidebar right is enabled -->
     <!-- Sidebar right skeleton-->
-    <div v-cloak class="fixed top-0 bottom-0 right-0 translate-x-full bg-sidebar-right-bg border-sidebar-right-border lg:sticky lg:border-l lg:shrink-0 lg:pt-6 lg:translate-x-0 sm:w-1/2 lg:w-64 lg:z-0 md:w-104 sidebar-right skeleton">
+    <div v-cloak class="fixed top-0 bottom-0 right-0 translate-x-full bg-sidebar-right-bg border-sidebar-right-border lg:sticky lg:border-l lg:shrink-0 lg:pt-6 lg:translate-x-0 sm:w-1/2 lg:z-0 sidebar-right skeleton layout-sidebar-right-width-md layout-sidebar-right-width-lg">
         <div class="pl-5">
             <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
             <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
