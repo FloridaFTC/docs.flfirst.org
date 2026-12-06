@@ -24,29 +24,16 @@ There are three main opportunities to support the Florida _FIRST_ Tech Challenge
 ### Direct to Team Funding
 
 _FIRST_ Tech Challenge teams face startup and seasonal costs.
-A **brand new** _FIRST_ Tech Challenge team requires:
+You can see a full breakdown of typical costs here:
 
-- $325 _FIRST_ registration fee
-- $150–300 League fee
-- $285 Driver Kit
-- $325 Electronics Kit
-- $650+ Hardware Kit
-- $250 (partial) or $485 (full) Game Set
-- Additional costs for tools and additional hardware
+[!card compact](../teams/team-budget.md)
 
 Even if teams receive grants through _FIRST_, they are unable to pay their league fee or purchase additional tools and hardware with this money.
 Your support can help a new team get off the ground.
 
-**Returning teams** require (each season):
-
-- $325 _FIRST_ registration fee
-- $150–300 League fee
-- $250 (partial) or $485 (full) Game Set
-- Additional costs for tools and additional hardware
-
 For supporters in Florida, direct-to-team support can impact students in your local area or around the state.
 
-!!!question Interested?
+!!!success
 Contact **AJ Foster** ([afoster@firstpartners.org](mailto:afoster@firstpartners.org)) if you would like to discuss direct-to-team funding options.
 Please note that _FIRST_ privacy policy restricts sharing coach contact information, however we can facilitate connections with potential sponsors.
 !!!
@@ -66,7 +53,7 @@ Sponsorship of a league can reduce the costs of all league teams.
 League fees cannot be paid using grant money held by _FIRST_, so this can have a great impact on those teams.
 !!!
 
-!!!question Interested?
+!!!success
 Contact **AJ Foster** ([afoster@firstpartners.org](mailto:afoster@firstpartners.org)) to get connected with league leaders in your area.
 !!!
 
@@ -79,6 +66,6 @@ Teams advance from this event to the _FIRST_ Championship event and Premier Even
 Creating an event of this scale requires significant expenses related to the venue, volunteer meals, and materials.
 We are grateful to our sponsors for enabling a high-quality event for our top teams.
 
-!!!question Interested?
+!!!success
 Contact **AJ Foster** ([afoster@firstpartners.org](mailto:afoster@firstpartners.org)) for sponsorship opportunities.
 !!!

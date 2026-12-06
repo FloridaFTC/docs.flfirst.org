@@ -3,9 +3,17 @@
 Welcome to the documentation site for the Florida _FIRST_ Tech Challenge program.
 This site contains information for teams and volunteers of the program.
 
-If you're new to the program, start here:
+New to the program?
+Start here:
 
 [!ref](/overview.md)
+
+Interested in **starting a team**?
+Check out these guides:
+
+[!card layout="compact" icon="rocket"](/teams/getting-started.md)
+[!card layout="compact" icon="credit-card"](/teams/team-budget.md)
+[!card layout="compact" icon="checklist"](/teams/event-checklist.md)
 
 You can see the source of this site (and suggest changes) here:
 
