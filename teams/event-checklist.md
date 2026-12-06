@@ -8,7 +8,8 @@ Kickoff, Scrimmage, and other types of events have different requirements.
 See [Event Types](./event-types.md) for more information.
 !!!
 
-## 1. Be "Event Ready"
+<!-- prettier-ignore-start -->
+>>> Be "Event Ready"
 
 The term **Event Ready** is a term that _FIRST_ uses to describe teams that meet a few important requirements:
 
@@ -23,7 +24,7 @@ Coaches should consent to YPP screening as early as possible in the season to av
 It can take some time to finish screening — meanwhile, you won't be able to register for events.
 !!!
 
-## 2. Register on Region Manager
+>>> Register on Region Manager
 
 Event hosts rely on your registration to plan their events.
 
@@ -67,7 +68,7 @@ It may take a few days for completed payments to get synced.
 If you need to rescind your event registration for any reason, you can do so.
 Please also reach out to your league leaders to inform them.
 
-## 3. Print Team Roster
+>>> Print Team Roster
 
 _FIRST_ requires that all student team members are registered with signed electronic consent and release forms.
 
@@ -81,7 +82,7 @@ This roster should show all youth participants with completed electronic Consent
 
 Many events do not have access to a printer or public internet access, so it's important that coaches print their roster ahead of time.
 
-## 4. Self-Inspect
+>>> Self-Inspect
 
 Using the [Inspection Checklist](https://ftc-resources.firstinspires.org/ftc/archive/2026/event/inspection-check) as a guide, perform a self-inspection of your team's robot.
 
@@ -95,7 +96,7 @@ This includes:
 
 Having a coach or mentor become an expert in inspection — and volunteer as an inspector — is a strategy of high-performing teams.
 
-## 5. Prepare Your Robot
+>>> Prepare Your Robot
 
 Event day is stressful on robots.
 Conditions on the field are different with four robots; defensive play and game strategies can lead to big hits and breakage.
@@ -106,7 +107,7 @@ It's important to prepare your robot:
 - Check for loose bolts and set screws.
 - If you have access to a battery tester, test your batteries and choose the best ones for event day.
 
-## 6. Create a Pre-Match Checklist
+>>> Create a Pre-Match Checklist
 
 Event day is stressful on participants.
 This stress leads to making simple mistakes and forgetting important setup steps.
@@ -121,3 +122,6 @@ This includes:
 - Any other cues, such as untangling gamepad cables, initializing controllers, and pressing INIT.
 
 Teams have a limited amount of time to get ready for the match, so use a checklist to move through these steps efficiently and consistently.
+
+>>>
+<!-- prettier-ignore-end -->
