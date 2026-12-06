@@ -11,7 +11,9 @@ For larger changes (such as new pages and expanded topics), please open an issue
 
 The following pages require regular review and update:
 
-- [Dean's List Award](leagues/deans-list.md): update timeline and express signup link (along with any process changes)
+- [_FIRST_ Leadership Award](leagues/fla.md): update timeline (along with any process changes)
+  - [Interviewer](volunteers/first-leadership-award/interviewer.md): express signup (x2) and deadlines
+  - [Reviewer](volunteers/first-leadership-award/reviewer.md): express signup (x2) and deadlines
 
 The following pages need periodic review for accuracy:
 
