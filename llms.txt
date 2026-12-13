@@ -31,6 +31,12 @@
 - [FIRST Leadership Award](https://docs.flfirst.org/leagues/fla.md): This document contains an overview of the FIRST Leadership Award process for league leaders.
 - [Trophy Ordering](https://docs.flfirst.org/leagues/trophies.md): This document contains information about ordering League Tournament trophies for league leaders.
 
+## Florida Championship
+
+- [Overview](https://docs.flfirst.org/flcmp/home.md): The Florida Championship is a two-day event celebrating all of the hard work of Florida FIRST Tech Challenge teams. Teams advancing from their local League Tournament events compete for a chance to attend the FIRST Championship and Premier Events around the world.
+- [Volunteer Shirt Contest](https://docs.flfirst.org/flcmp/shirt-contest.md): Each season, one spot at the Florida Championship is reserved for a special invitation to the team that wins the Volunteer T-shirt Design Contest. Occurring in December of each year, this is a chance for creative students to design the shirt that will be worn by volunteers at the event.
+- [Team Lottery](https://docs.flfirst.org/flcmp/team-lottery.md): Each season, one spot at the Florida Championship is reserved for a special invitation to the team that wins the Team Lottery. This is a chance for teams that haven't attended the Florida Championship recently to experience the celebration.
+
 ## Sponsors
 
 - [About Sponsorship](https://docs.flfirst.org/sponsors/home.md): The Florida FIRST Tech Challenge program relies on the generous support of our volunteers and sponsors. If you or your company are interested in supporting
