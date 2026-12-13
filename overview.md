@@ -87,26 +87,7 @@ As they participate in League Meets, teams accumulate a ranking.
 At the league’s capstone League Tournament event, teams play additional matches, enter into playoff rounds, and participate in a judging process for judged awards.
 High-performing teams from the League Tournament will advance to the Florida Championship.
 
-```mermaid
-graph LR
-    S("`**Scrimmages**
-    _Practice Only_`")
-    LM("`**League Meets**
-    _Matches Only_`")
-    LT("`**League Tournament**
-    _Matches + Judging_`")
-    FL("`**Florida Championship**`")
-    FC("`**_FIRST_ Championship**
-    _Houston, TX_`")
-    PE("`**Premier Events**
-    _Around the world_`")
-
-    S ~~~ LM
-    LM -->|Ranking| LT
-    LT -->|Advances| FL
-    FL -->|Advances| FC
-    FL -->|Advances| PE
-```
+{{ include "advancement" }}
 
 Each league is an informal entity led by a volunteer league leadership committee.
 They plan events in their area and perform the majority of communication with teams and volunteers throughout the year.
