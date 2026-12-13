@@ -4,8 +4,8 @@ date: 2026-12-12
 order: 50
 ---
 
-Each year, one spot at the Florida Championship is reserved for a special invitation to the team that wins the Volunteer T-shirt Design Contest.
-Occurring in December of each season, this is a chance for creative students to design the shirt that will be worn by volunteers at the event.
+Each season, one spot at the Florida Championship is reserved for a special invitation to the team that wins the Volunteer T-shirt Design Contest.
+Occurring in December of each year, this is a chance for creative students to design the shirt that will be worn by volunteers at the event.
 
 Because winning the contest includes an invitation to the Florida Championship, there are **strict guidelines** for submissions.
 Be sure to read them thoroughly and ask for clarification if necessary.

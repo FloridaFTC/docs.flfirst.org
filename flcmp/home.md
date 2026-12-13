@@ -34,7 +34,7 @@ The results are announced early in the new year.
 Traditionally, two spots are reserved for special invitations:
 
 1. The winner of the [Volunteer T-shirt Design Contest](./shirt-contest.md), and
-2. The winner of the Team Lottery.
+2. The winner of the [Team Lottery](team-lottery.md).
 
 ## Dual-Division
 
